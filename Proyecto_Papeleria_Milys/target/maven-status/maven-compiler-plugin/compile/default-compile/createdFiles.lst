@@ -1,0 +1,9 @@
+com\milys\papeleria\controller\ProductoControlador.class
+com\milys\papeleria\PapeleriaApplication.class
+com\milys\papeleria\repository\ProductoRepositorio.class
+com\milys\papeleria\controller\CarritoController.class
+com\milys\papeleria\controller\WebConfig.class
+com\milys\papeleria\service\CarritoService.class
+com\milys\papeleria\model\ItemCarrito.class
+com\milys\papeleria\model\Producto.class
+com\milys\papeleria\controller\SecurityConfig.class
